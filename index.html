@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GTA VI - Grand Theft Auto VI Official Website Clone</title>
+    <!-- Link to unified global stylesheet -->
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <!-- ==================== STICKY NAVIGATION HEADER ==================== -->
+    <header class="header" id="mainHeader">
+        <div class="logo-container">
+            <span class="brand-presents">Grand Theft Auto</span>
+            <!-- Stylized white VI logo matching GTA VI branding -->
+            <svg class="vi-logo" viewBox="0 0 45 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                aria-label="GTA VI Logo">
+                <path d="M0 0H8.5L14.5 16.5L20.5 0H29L18.5 24H10.5L0 0Z" fill="currentColor" />
+                <rect x="33" y="0" width="8" height="24" fill="currentColor" />
+            </svg>
+        </div>
+        <div class="nav-actions">
+            <nav class="editorial-nav">
+                <a href="#heroCoverArtSection" class="nav-link">Home</a>
+                <a href="#protagonistSection" class="nav-link">Protagonists</a>
+                <a href="#locationSection" class="nav-link">Locations</a>
+                <a href="#trailerSection" class="nav-link">Trailer</a>
+            </nav>
+            <a href="#preorderBtn" class="preorder-btn" id="preorderBtn">Pre-Order Now</a>
+            <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Wrapper containing all cinematic sections -->
+    <div class="page-scroll-container">
+
+        <!-- ==================== SECTION 1: HERO COVER ART SECTION ==================== -->
+        <section class="hero-cover-art-section" id="heroCoverArtSection">
+            <div class="vignette-overlay"></div>
+            <div class="noise-overlay"></div>
+
+            <div class="hero-inner-container">
+                <!-- Fine-art framed Cover Art Container -->
+                <div class="art-frame" id="artFrame">
+                    <img class="cover-art"
+                        src="https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg"
+                        alt="GTA VI Official Cover Art Landscape" referrerpolicy="no-referrer" />
+                </div>
+
+                <!-- Bottom Row: Coming, Pre-order button, Consoles -->
+                <div class="controls-row" id="controlsRow">
+                    <div class="coming-info">
+                        <span class="coming-label">Coming</span>
+                        <span class="coming-date">November 19, 2026</span>
+                    </div>
+
+                    <div class="button-container">
+                        <a href="#preorderBtn" class="preorder-action-btn">Pre-Order Now</a>
+                    </div>
+
+                    <div class="console-logos">
+                        <img src="https://www.bing.com/th/id/OIP.3x_0RemJXjy73-8GNyq6qgHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.9&pid=ImgAns&rm=2"
+                            alt="PlayStation 5" class="console-brands-img ps5" referrerpolicy="no-referrer" />
+                        <img src="https://www.citypng.com/public/uploads/preview/white-xbox-series-s-series-x-logos-701751694790442fi6mee22go.png"
+                            alt="Xbox Series X|S" class="console-brands-img xbox" referrerpolicy="no-referrer" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll down indicator chevron (links to the Protagonists Section now) -->
+            <div class="scroll-down-container">
+                <a href="#protagonistSection" class="scroll-down-btn" aria-label="Scroll Down">
+                    <svg class="scroll-down-icon" viewBox="0 0 24 24">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 2: PROTAGONISTS SECTION ==================== -->
+        <section class="protagonists-section" id="protagonistSection">
+            <div class="noise-overlay"></div>
+
+            <!-- Hero background banner image (Lucia and Jason leaning on car) -->
+            <div class="hero-banner-container">
+                <div class="hero-vignette"></div>
+            </div>
+
+            <!-- Scrollable Cards Container overlaying the hero banner -->
+            <div class="cards-overlay-container">
+
+                <!-- Ultimate Edition Card -->
+                <div class="ultimate-card" id="ultimateSection">
+                    <!-- Palm tree silhouetted SVGs on edges -->
+                    <svg class="palm-silhouette palm-left" viewBox="0 0 320 600" fill="currentColor">
+                        <path
+                            d="M 0 600 C 60 550 140 450 160 300 C 170 200 130 100 80 20 C 70 10 60 20 65 30 C 95 100 115 190 105 280 C 95 360 40 480 0 520 Z" />
+                        <path
+                            d="M 0 540 C 90 490 180 370 200 220 C 210 130 170 50 120 0 C 110 -10 100 0 105 10 C 135 70 155 150 145 230 C 135 310 70 420 0 460 Z" />
+                        <path
+                            d="M 0 460 C 100 420 190 280 180 130 C 175 70 130 10 90 -20 C 80 -30 75 -20 80 -10 C 105 40 125 110 120 180 C 110 250 50 350 0 380 Z" />
+                        <path
+                            d="M 0 600 C 100 590 200 520 240 400 C 260 320 240 220 190 140 C 180 130 170 140 175 150 C 210 210 220 290 200 360 C 180 430 100 510 0 530 Z" />
+                    </svg>
+                    <svg class="palm-silhouette palm-right" viewBox="0 0 320 600" fill="currentColor">
+                        <path
+                            d="M 0 600 C 60 550 140 450 160 300 C 170 200 130 100 80 20 C 70 10 60 20 65 30 C 95 100 115 190 105 280 C 95 360 40 480 0 520 Z" />
+                        <path
+                            d="M 0 540 C 90 490 180 370 200 220 C 210 130 170 50 120 0 C 110 -10 100 0 105 10 C 135 70 155 150 145 230 C 135 310 70 420 0 460 Z" />
+                        <path
+                            d="M 0 460 C 100 420 190 280 180 130 C 175 70 130 10 90 -20 C 80 -30 75 -20 80 -10 C 105 40 125 110 120 180 C 110 250 50 350 0 380 Z" />
+                        <path
+                            d="M 0 600 C 100 590 200 520 240 400 C 260 320 240 220 190 140 C 180 130 170 140 175 150 C 210 210 220 290 200 360 C 180 430 100 510 0 530 Z" />
+                    </svg>
+
+                    <!-- Modern, wider two-column layout matching image -->
+                    <div class="ultimate-card-content">
+                        <!-- Left side: Artwork with spaced out title above it -->
+                        <div class="ultimate-left-col">
+                            <div class="ultimate-spaced-subtitle">U L T I M A T E &nbsp; E D I T I O N</div>
+                            <div class="cover-art-container-new">
+                                <img class="cover-art-img"
+                                    src="https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_tablet.02g1-9rnvku2p.jpg"
+                                    alt="GTA VI Official Cover Art" />
+                            </div>
+                        </div>
+
+                        <!-- Right side: Huge Title, Description, and Pill Action Button -->
+                        <div class="ultimate-right-col">
+                            <h2 class="ultimate-huge-title">ULTIMATE<br />EDITION</h2>
+                            <p class="ultimate-desc">An exclusive collection of items threaded across all aspects of
+                                Jason and Lucia’s
+                                story.</p>
+                            <div class="ultimate-action-wrapper">
+                                <a href="#preorderBtn" class="btn-sandy-pill">Learn More <span
+                                        class="arrow-icon">&rarr;</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vintage Vice City Pack pre-order bonuses card -->
+                <div class="bonus-card" id="bonusSection">
+                    <div class="bonus-card-overlay"></div>
+                    <div class="bonus-content">
+                        <span class="bonus-tag">Pre-Order Bonuses</span>
+                        <h2 class="bonus-title">Vintage<br />Vice City Pack</h2>
+                        <p class="bonus-desc">Pre-order to get unique benefits that flash back to when the neon burned
+                            brightest.
+                        </p>
+                        <a href="#preorderBtn" class="btn-lime">Learn More <span class="arrow-icon">&rarr;</span></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 3: LOCATIONS SECTION ==================== -->
+        <section class="location-section" id="locationSection">
+            <div class="background-overlay"></div>
+            <div class="noise-overlay"></div>
+
+            <!-- Clean, focused layout matching user screenshot -->
+            <div class="location-content-container">
+                <h1 class="location-title">Vice City, USA.</h1>
+                <p class="location-description">
+                    Jason and Lucia have always known the deck is stacked against them. But when an easy score goes
+                    wrong, they
+                    find themselves on the darkest side of the sunniest place in America, in the middle of a criminal
+                    conspiracy
+                    stretching across the state of Leonida – forced to rely on each other more than ever if they want to
+                    make it
+                    out alive.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 4: TRAILER 2 CARD ==================== -->
+        <section class="trailer-section" id="trailerSection">
+            <div class="noise-overlay"></div>
+            <div class="bento-card trailer-card">
+                <!-- Vignette gradient inside the rounded card -->
+                <div class="card-gradient-overlay"></div>
+
+                <div class="card-content-wrapper bottom-left">
+                    <div class="card-label">Videos</div>
+                    <h2 class="card-title">Trailer 2</h2>
+                    <p class="card-description">
+                        The biggest, most immersive evolution of the Grand Theft Auto series yet.
+                    </p>
+                    <a href="https://youtube.com" target="_blank" class="card-action-btn pill-btn coral-btn">
+                        <span class="play-icon">▶</span> Watch Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 5: BENTO COLUMNS (LEONIDA & MEDIA) ==================== -->
+        <section class="bento-section" id="bentoSection">
+            <div class="noise-overlay"></div>
+
+            <!-- Bento Card 1: Only in Leonida -->
+            <div class="bento-card leonida-card">
+                <div class="card-gradient-overlay"></div>
+
+                <div class="card-content-wrapper bottom-right">
+                    <div class="card-label">People & Places</div>
+                    <h2 class="card-title">Only in Leonida</h2>
+                    <p class="card-description">
+                        Vice City, USA. The darkest side of the sunniest place in America.
+                    </p>
+                    <a href="https://rockstargames.com" target="_blank" class="card-action-btn pill-btn outline-btn">
+                        Explore More <span class="arrow-icon">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bento Card 2: Media & Artwork -->
+            <div class="bento-card media-card">
+                <div class="card-gradient-overlay"></div>
+
+                <div class="card-content-wrapper bottom-left">
+                    <div class="card-label">Downloads</div>
+                    <h2 class="card-title">Media & Artwork</h2>
+                    <p class="card-description">
+                        Download and share official videos, screenshots, and more.
+                    </p>
+                    <a href="https://rockstargames.com" target="_blank" class="card-action-btn pill-btn lime-btn">
+                        See All <span class="arrow-icon">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 6: FOOTER & PROPAGANDA ==================== -->
+        <footer class="rockstar-footer" id="rockstarFooter">
+            <div class="noise-overlay"></div>
+
+            <!-- Big Styled GTA VI Logo -->
+            <div class="gta-vi-footer-logo-container">
+                <div class="gta-logo-wrapper">
+                    <!-- Retro Styled Grand Theft Auto script over colorful gradient VI background -->
+                    <div class="footer-vi-bg">VI</div>
+                    <div class="footer-gta-text">grand theft auto</div>
+                </div>
+            </div>
+
+            <!-- Newsletter Subscription / Propaganda Banner -->
+            <div class="propaganda-banner-container">
+                <div class="propaganda-inner-pill">
+                    <div class="propaganda-left-brand">
+                        <!-- Rockstar Games Custom Logo (Star next to R) -->
+                        <svg class="rockstar-star-logo" viewBox="0 0 100 100" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg" aria-label="Rockstar Games Logo">
+                            <path d="M45,15 L52,38 L77,38 L57,53 L64,78 L45,63 L26,78 L33,53 L13,38 L38,38 Z"
+                                fill="#ffffff" />
+                            <text x="35" y="93" font-family="'Arial Black', sans-serif" font-weight="900" font-size="34"
+                                fill="#ffffff">R</text>
+                        </svg>
+                        <span class="propaganda-brand-text">Get Rockstar Propaganda</span>
+                    </div>
+                    <div class="propaganda-right-msg">
+                        Get the latest game announcements, updates on special events and offers, and much more from
+                        Rockstar Games.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Media Icons (Twitter/X, Instagram, YouTube, TikTok, Facebook, Twitch, Discord) -->
+            <div class="social-links-row">
+                <!-- X / Twitter -->
+                <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="X (Twitter)">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                    </svg>
+                </a>
+                <!-- Instagram -->
+                <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                    </svg>
+                </a>
+                <!-- YouTube -->
+                <a href="https://youtube.com" target="_blank" class="social-icon" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M23.498 6.163a3.003 3.003 0 00-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.508a3.003 3.003 0 00-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 002.11 2.11c1.871.508 9.388.508 9.388.508s7.517 0 9.388-.508a3.003 3.003 0 002.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                    </svg>
+                </a>
+                <!-- TikTok -->
+                <a href="https://tiktok.com" target="_blank" class="social-icon" aria-label="TikTok">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.06-2.89-.54-4.06-1.4-.48-.36-.91-.78-1.27-1.25v6.57c.06 1.8-.34 3.65-1.39 5.08-1.35 1.83-3.62 2.95-5.91 2.97-2.31.02-4.66-.93-5.99-2.82C2.44 16.91 2 14.71 2.43 12.55 2.85 10.4 4.3 8.44 6.32 7.54c1.35-.6 2.87-.73 4.3-.39V11.3c-.93-.31-1.99-.21-2.83.34-.84.55-1.38 1.52-1.42 2.53-.08 1.35.74 2.68 1.99 3.12.97.35 2.1.2 2.85-.49.77-.7 1.05-1.79.97-2.8V.02z" />
+                    </svg>
+                </a>
+                <!-- Facebook -->
+                <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+                    </svg>
+                </a>
+                <!-- Twitch -->
+                <a href="https://twitch.tv" target="_blank" class="social-icon" aria-label="Twitch">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z" />
+                    </svg>
+                </a>
+                <!-- Discord -->
+                <a href="https://discord.com" target="_blank" class="social-icon" aria-label="Discord">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.67 4.367a.07.07 0 00-.031.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.094 13.094 0 01-1.873-.894.077.077 0 01-.008-.128c.126-.093.252-.19.372-.287a.075.075 0 01.077-.011c3.92 1.793 8.18 1.793 12.061 0a.073.073 0 01.078.009c.12.099.246.195.373.289a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.894.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.156 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.156 2.418z" />
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Corporate Policy links -->
+            <div class="footer-links-row">
+                <a href="#" class="footer-link">Corporate</a>
+                <a href="#" class="footer-link">Privacy</a>
+                <a href="#" class="footer-link">Cookie Settings</a>
+                <a href="#" class="footer-link">Cookie Policy</a>
+                <a href="#" class="footer-link">Legal</a>
+                <a href="#" class="footer-link">Do Not Sell or Share My Personal Information</a>
+            </div>
+
+            <!-- ESRB Rating section -->
+            <div class="esrb-rating-block">
+                <div class="esrb-badge">
+                    <span class="esrb-letter">RP</span>
+                    <span class="esrb-text">RATING PENDING</span>
+                </div>
+                <div class="esrb-description-box">
+                    <p class="esrb-title">May contain content inappropriate for children.</p>
+                    <p class="esrb-subtitle">Visit <a href="https://esrb.org" target="_blank"
+                            class="esrb-link">esrb.org</a> for
+                        rating information.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ==================== FULLSCREEN OVERLAY MENU ==================== -->
+    <div class="fullscreen-menu-overlay" id="fullscreenMenuOverlay">
+        <!-- Left Panel: Sunset/gradient brand cover -->
+        <div class="menu-left-panel">
+            <div class="menu-noise-overlay"></div>
+            <div class="menu-vignette-overlay"></div>
+
+            <!-- Premium custom-drawn vector GTA VI Palm Logo -->
+            <div class="menu-logo-container">
+                <svg class="menu-gta-vi-logo" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gta-sunset-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#12061e" />
+                            <stop offset="45%" stop-color="#601140" />
+                            <stop offset="75%" stop-color="#ab326c" />
+                            <stop offset="100%" stop-color="#ffa087" />
+                        </linearGradient>
+                        <clipPath id="vi-letter-clip">
+                            <!-- V shape -->
+                            <path d="M 50,40 L 170,260 L 290,40 L 235,40 L 170,165 L 105,40 Z" />
+                            <!-- I shape -->
+                            <path d="M 310,40 L 370,40 L 370,260 L 310,260 Z" />
+                        </clipPath>
+                    </defs>
+
+                    <!-- White stroke behind the letters to create a crisp outlines -->
+                    <path d="M 50,40 L 170,260 L 290,40 L 235,40 L 170,165 L 105,40 Z" fill="none" stroke="#ffffff"
+                        stroke-width="4" stroke-linejoin="miter" />
+                    <path d="M 310,40 L 370,40 L 370,260 L 310,260 Z" fill="none" stroke="#ffffff" stroke-width="4"
+                        stroke-linejoin="miter" />
+
+                    <!-- Clipped sunset gradient inside the letters with palm silhouettes -->
+                    <g clip-path="url(#vi-letter-clip)">
+                        <!-- Background gradient inside the VI -->
+                        <rect x="0" y="0" width="400" height="300" fill="url(#gta-sunset-grad)" />
+
+                        <!-- Left Palm Tree Silhouette -->
+                        <!-- Trunk -->
+                        <path d="M 125,260 Q 155,160 145,80" fill="none" stroke="#120317" stroke-width="8"
+                            stroke-linecap="round" />
+                        <!-- Palm leaves -->
+                        <path d="M 145,80 Q 95,65 65,95 Q 105,105 145,80 Z" fill="#120317" />
+                        <path d="M 145,80 Q 110,35 130,10 Q 145,45 145,80 Z" fill="#120317" />
+                        <path d="M 145,80 Q 185,35 205,65 Q 180,85 145,80 Z" fill="#120317" />
+                        <path d="M 145,80 Q 195,100 215,145 Q 175,120 145,80 Z" fill="#120317" />
+                        <path d="M 145,80 Q 135,120 100,160 Q 120,125 145,80 Z" fill="#120317" />
+                        <path d="M 145,80 Q 80,105 50,140 Q 90,120 145,80 Z" fill="#120317" />
+                        <path d="M 145,80 Q 170,125 180,170 Q 160,130 145,80 Z" fill="#120317" />
+
+                        <!-- Right Palm Tree Silhouette -->
+                        <!-- Trunk -->
+                        <path d="M 335,260 Q 315,150 345,90" fill="none" stroke="#120317" stroke-width="8"
+                            stroke-linecap="round" />
+                        <!-- Palm leaves -->
+                        <path d="M 345,90 Q 295,75 270,110 Q 310,115 345,90 Z" fill="#120317" />
+                        <path d="M 345,90 Q 320,45 340,15 Q 350,50 345,90 Z" fill="#120317" />
+                        <path d="M 345,90 Q 385,45 400,80 Q 375,95 345,90 Z" fill="#120317" />
+                        <path d="M 345,90 Q 390,110 410,155 Q 370,130 345,90 Z" fill="#120317" />
+                        <path d="M 345,90 Q 330,130 295,170 Q 315,135 345,90 Z" fill="#120317" />
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Left panel footer containing Release Date, Pre-Order button, and console brands -->
+            <div class="menu-left-footer">
+                <div class="menu-coming-info">
+                    <span class="menu-coming-label">COMING</span>
+                    <span class="menu-coming-date">NOVEMBER 19, 2026</span>
+                </div>
+
+                <div class="menu-preorder-container">
+                    <a href="#preorderBtn" class="menu-preorder-action-btn" id="menuPreorderBtnLink">Pre-Order Now</a>
+                </div>
+
+                <div class="menu-platform-logos">
+                    <img src="https://www.bing.com/th/id/OIP.3x_0RemJXjy73-8GNyq6qgHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.9&pid=ImgAns&rm=2"
+                        alt="PlayStation 5" class="menu-console-logo ps5" referrerpolicy="no-referrer" />
+                    <img src="https://www.citypng.com/public/uploads/preview/white-xbox-series-s-series-x-logos-701751694790442fi6mee22go.png"
+                        alt="Xbox Series X|S" class="menu-console-logo xbox" referrerpolicy="no-referrer" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Panel: Navigation menu links and brand headers -->
+        <div class="menu-right-panel">
+
+            <!-- Top header row inside navigation overlay -->
+            <div class="menu-right-header">
+                <div class="menu-brand-meta">
+                    <!-- Rockstar logo next to title -->
+                    <svg class="menu-rockstar-logo" viewBox="0 0 100 100" fill="currentColor"
+                        xmlns="http://www.w3.org/2000/svg" aria-label="Rockstar Games Logo">
+                        <path d="M45,15 L52,38 L77,38 L57,53 L64,78 L45,63 L26,78 L33,53 L13,38 L38,38 Z"
+                            fill="#ffffff" />
+                        <text x="35" y="93" font-family="'Arial Black', sans-serif" font-weight="900" font-size="34"
+                            fill="#ffffff">R</text>
+                    </svg>
+                    <span class="menu-brand-divider">|</span>
+                    <span class="menu-game-title">Grand Theft Auto VI</span>
+                </div>
+
+                <!-- Close menu circular button -->
+                <button class="menu-close-btn" id="menuCloseBtn" aria-label="Close Menu">
+                    <svg class="menu-close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Navigation Links list -->
+            <nav class="menu-nav-links">
+                <a href="#heroCoverArtSection" class="menu-nav-item active" id="menuLinkHome">
+                    <span>HOME</span>
+                </a>
+                <a href="#ultimateSection" class="menu-nav-item" id="menuLinkUltimate">
+                    <span>ULTIMATE EDITION</span>
+                </a>
+                <a href="#locationSection" class="menu-nav-item" id="menuLinkLocations">
+                    <span>ONLY IN LEONIDA</span>
+                    <svg class="menu-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </a>
+                <a href="#trailerSection" class="menu-nav-item" id="menuLinkTrailers">
+                    <span>TRAILERS</span>
+                    <svg class="menu-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </a>
+                <a href="#bentoSection" class="menu-nav-item" id="menuLinkMedia">
+                    <span>MEDIA</span>
+                    <svg class="menu-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </a>
+            </nav>
+
+            <!-- Bottom selector options -->
+            <div class="menu-right-footer">
+                <div class="menu-selector-item dropdown-toggle">
+                    <svg class="menu-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path
+                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                        </path>
+                    </svg>
+                    <span class="menu-footer-text">English</span>
+                    <svg class="menu-chevron-up-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                </div>
+
+                <div class="menu-selector-item dropdown-toggle">
+                    <span class="menu-footer-text font-mono">Motion</span>
+                    <svg class="menu-chevron-up-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="18 15 12 9 6 15"></polyline>
+                    </svg>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Vanilla Javascript to handle open and close menu instantly without animations -->
+    <script>
+        (function () {
+            const burgerMenu = document.getElementById('burgerMenu');
+            const menuCloseBtn = document.getElementById('menuCloseBtn');
+            const overlay = document.getElementById('fullscreenMenuOverlay');
+            const body = document.body;
+
+            if (burgerMenu && menuCloseBtn && overlay) {
+                // Open menu instantly
+                burgerMenu.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    body.classList.add('menu-active');
+                });
+
+                // Close menu instantly
+                menuCloseBtn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    body.classList.remove('menu-active');
+                });
+
+                // Also close menu instantly when clicking any link in the overlay menu
+                const menuLinks = overlay.querySelectorAll('a');
+                menuLinks.forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        body.classList.remove('menu-active');
+                    });
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,1655 @@
+/* ==========================================================================
+   GTA VI Landing Page - Ultimate Complete Cinematic Clone (All Sections)
+   Theme: Editorial Aesthetic (High-Contrast, Pure Typography, Cinematic Bento)
+   ========================================================================== */
+
+/* 1. Google Font Integration */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+/* 2. Global Resets & Body Scroll */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+    /* Design System Colors */
+    --bg-color: #050505;
+    --text-white: #ffffff;
+    --text-gray: rgba(255, 255, 255, 0.7);
+    --text-muted: rgba(255, 255, 255, 0.5);
+    --border-light: rgba(255, 255, 255, 0.1);
+    --border-subtle: rgba(255, 255, 255, 0.06);
+    --glass-bg: rgba(12, 12, 12, 0.75);
+
+    /* Highlight Accents */
+    --coral-pink: #ff9e8a;
+    --lime-green: #d2fc65;
+    --sand-beige: #f3eee3;
+    --neon-lime: #e1f98e;
+
+    /* Typography */
+    --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif;
+    --font-display: 'Space Grotesk', sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: var(--font-primary);
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* 3. Navigation Header (Fixed across all sections for smooth continuity) */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    z-index: 100;
+    padding: 40px 64px;
+    background: linear-gradient(to bottom, rgba(5, 5, 5, 0.95) 0%, rgba(5, 5, 5, 0.5) 50%, rgba(5, 5, 5, 0) 100%);
+}
+
+/* Logo container & branding presents prefix */
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.brand-presents {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.32em;
+    opacity: 0.6;
+    text-transform: uppercase;
+}
+
+.vi-logo {
+    height: 24px;
+    width: auto;
+    color: #ffffff;
+}
+
+/* Navigation Actions Group */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* Editorial Horizontal Nav Menu */
+.editorial-nav {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-link {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #ffffff;
+    opacity: 0.6;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.25s ease;
+}
+
+.nav-link:hover {
+    opacity: 1;
+}
+
+/* Pre-Order Header Button */
+.preorder-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #050505;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 12px 28px;
+    border: 1px solid #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.preorder-btn:hover {
+    background-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 4px 25px rgba(255, 255, 255, 0.15);
+}
+
+/* Burger Menu (Circular container matching the editorial spec) */
+.burger-menu {
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 0;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.burger-menu:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.burger-bar {
+    width: 16px;
+    height: 2px;
+    background-color: #ffffff;
+    border-radius: 1px;
+}
+
+/* Page Scroll Container holding all content */
+.page-scroll-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+/* ==================== SECTION 1: HERO COVER ART SECTION ==================== */
+.hero-cover-art-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    background-image: radial-gradient(circle at 50% -20%, rgba(255, 255, 255, 0.05) 0%, rgba(0, 0, 0, 0) 60%),
+        radial-gradient(circle at 50% 120%, rgba(255, 255, 255, 0.03) 0%, rgba(0, 0, 0, 0) 50%);
+    padding: 140px 64px 80px 64px;
+}
+
+/* Cinematic overlays */
+.vignette-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, transparent 30%, rgba(0, 0, 0, 0.85) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero-inner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    gap: 40px;
+    z-index: 5;
+}
+
+/* Framed Cover Art Layout */
+.art-frame {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.01);
+    border: 1px solid var(--border-light);
+    padding: 6px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.95);
+    position: relative;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.art-frame:hover {
+    transform: scale(1.005);
+}
+
+.cover-art {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+/* Controls row below cover art */
+.controls-row {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    width: 100%;
+    align-items: center;
+    gap: 24px;
+}
+
+.coming-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.coming-label {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.coming-date {
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1;
+    letter-spacing: 0.02em;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* Prominent Pre-order button styling - Coral Pink */
+.preorder-action-btn {
+    background-color: var(--coral-pink);
+    color: #050505;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    padding: 16px 48px;
+    border: 1.5px solid var(--coral-pink);
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    display: inline-block;
+    box-shadow: 0 4px 20px rgba(255, 158, 138, 0.2);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.preorder-action-btn:hover {
+    background-color: transparent;
+    color: var(--coral-pink);
+    border-color: var(--coral-pink);
+    box-shadow: 0 10px 30px rgba(255, 158, 138, 0.35);
+    transform: translateY(-2px);
+}
+
+/* Console trademarks - Custom image */
+.console-logos {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+.console-brands-img {
+    max-height: 44px;
+    width: auto;
+    opacity: 0.8;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.console-brands-img.ps5 {
+    mix-blend-mode: screen;
+    /* Blend out any dark background from the Bing image to keep only the white PS5 logo */
+    filter: brightness(1.2);
+}
+
+.console-brands-img.xbox {
+    mix-blend-mode: screen;
+    /* Blend out any dark background if any */
+}
+
+.console-brands-img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* Scroll down chevron container */
+.scroll-down-container {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.scroll-down-btn {
+    color: rgba(255, 255, 255, 0.4);
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.scroll-down-btn:hover {
+    color: #ffffff;
+    transform: translateY(4px);
+}
+
+.scroll-down-icon {
+    width: 24px;
+    height: 24px;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    fill: none;
+}
+
+
+/* ==================== SECTION 2: LOCATIONS SECTION ==================== */
+.location-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    /* Push content container to bottom left */
+
+    /* Background image setup */
+    background-image: url('https://www.rockstargames.com/VI/_next/static/media/Vice_City_08.0bbg_xp4hqdvz.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Symmetric paddings and offset for top sticky header */
+    padding: 120px 80px 120px 80px;
+    z-index: 1;
+}
+
+/* Deep Violet-Navy Sunset Contrast Overlays */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle, transparent 20%, rgba(5, 5, 5, 0.8) 100%),
+        linear-gradient(0deg, rgba(5, 5, 5, 0.95) 0%, rgba(5, 5, 5, 0.4) 50%, transparent 100%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Visual Noise/Texture Overlay for Editorial vibe */
+.noise-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.03;
+    mix-blend-mode: overlay;
+    background-image: url('https://www.transparenttextures.com/patterns/p6-dark.png');
+    z-index: 1;
+}
+
+/* Clean, focused layout container matching user screenshot */
+.location-content-container {
+    max-width: 1280px;
+    /* Precise layout structure allowing elegant wide flow */
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    z-index: 10;
+    margin-bottom: 20px;
+}
+
+/* Large Display Title matching Editorial style perfectly */
+.location-title {
+    font-family: var(--font-primary);
+    font-size: clamp(3.2rem, 6.2vw, 6.5rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    background: linear-gradient(to right, #f29082 0%, #eab6a0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
+    margin: 0;
+}
+
+/* Story description with clean, high-readability sans-serif font */
+.location-description {
+    font-family: var(--font-primary);
+    font-size: clamp(1.35rem, 2.25vw, 2.45rem);
+    font-weight: 500;
+    line-height: 1.35;
+    color: #f1a3be;
+    /* Beautiful sunset-rose color from image */
+    max-width: 1200px;
+    letter-spacing: -0.015em;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ==================== SECTION 3: PROTAGONISTS SECTION ==================== */
+.protagonists-section {
+    position: relative;
+    width: 100%;
+    padding: 0 64px 100px 64px;
+    background-color: #050505;
+    z-index: 10;
+}
+
+/* Fixed/Hero background banner (Lucia and Jason on Car) */
+.hero-banner-container {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    min-height: 600px;
+    background-image: url('https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_01_With_Logos_landscape.04a3h9o2l4tmn.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9);
+}
+
+.hero-vignette {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.1) 40%, rgba(0, 0, 0, 0.6) 80%, #050505 100%);
+    pointer-events: none;
+}
+
+/* Content cards floating over protagonists banner */
+.cards-overlay-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    margin-top: -160px;
+    /* Elevated overlap overlay */
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Card 1: Ultimate Edition Card (Frosted Sunset Gradient Canvas) */
+.ultimate-card {
+    background: linear-gradient(135deg, #110925 0%, #2e123c 35%, #7a1d53 75%, #db5e71 100%);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 28px;
+    padding: 64px 80px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+}
+
+/* Palm tree background silhouettes styled artistically */
+.palm-silhouette {
+    position: absolute;
+    bottom: 0;
+    height: 100%;
+    width: 320px;
+    opacity: 0.12;
+    /* Perfectly visible but beautifully blended as in photo */
+    color: #ffffff;
+    pointer-events: none;
+}
+
+.palm-left {
+    left: 0;
+}
+
+.palm-right {
+    right: 0;
+    transform: scaleX(-1);
+}
+
+/* Two-column responsive layout */
+.ultimate-card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 64px;
+    position: relative;
+    z-index: 5;
+    width: 100%;
+}
+
+/* Left side: Artwork with spaced out title above it */
+.ultimate-left-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.ultimate-spaced-subtitle {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.55em;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Inset frame artwork tablet */
+.cover-art-container-new {
+    border: 6px solid #140d29;
+    /* Thick elegant frame border */
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.95);
+    background-color: #000000;
+    width: 440px;
+    /* Large, massive layout size */
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cover-art-container-new .cover-art-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Right Column styling */
+.ultimate-right-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    flex-grow: 1;
+    max-width: 520px;
+}
+
+.ultimate-huge-title {
+    font-family: 'Arial Black', Impact, sans-serif;
+    font-size: clamp(3.2rem, 5.5vw, 4.8rem);
+    /* Tall, massive and condensed feel */
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    color: #fffee5;
+    /* Cream/ivory yellow color exactly matching image */
+    text-transform: uppercase;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.ultimate-desc {
+    font-family: var(--font-primary);
+    font-size: clamp(14px, 1.25vw, 17px);
+    font-weight: 500;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.95);
+    max-width: 460px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.ultimate-action-wrapper {
+    margin-top: 8px;
+}
+
+/* Elegant sandy peach pill button from photo */
+.btn-sandy-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #eabf8d;
+    /* Perfect warm sandy tan from image */
+    color: #0a041c;
+    /* Deep rich dark text */
+    padding: 15px 40px;
+    border-radius: 9999px;
+    /* Pill shaped */
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(234, 191, 141, 0.25);
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), background-color 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-sandy-pill:hover {
+    transform: scale(1.04);
+    background-color: #f1cca3;
+    box-shadow: 0 8px 25px rgba(234, 191, 141, 0.4);
+}
+
+.btn-sandy-pill .arrow-icon {
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+.btn-sandy-pill:hover .arrow-icon {
+    transform: translateX(4px);
+}
+
+/* Card 2: Pre-Order Bonuses Card */
+.bonus-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    min-height: 520px;
+    background-image: url('https://www.rockstargames.com/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_01.05zaof7o1uz.3.jpg');
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+}
+
+.bonus-card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(5, 5, 5, 0) 0%, rgba(5, 5, 5, 0.3) 30%, rgba(5, 5, 5, 0.8) 65%, rgba(5, 5, 5, 0.95) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.bonus-content {
+    position: relative;
+    z-index: 2;
+    grid-column: 2;
+    padding: 60px 80px 60px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.bonus-tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: var(--coral-pink);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.bonus-title {
+    font-family: 'Arial Black', 'Helvetica Neue', sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.bonus-desc {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--text-gray);
+    margin-bottom: 32px;
+    max-width: 420px;
+}
+
+/* Preorder lime highlight button */
+.btn-lime {
+    background: rgba(210, 252, 101, 0.05);
+    border: 1.5px solid var(--lime-green);
+    color: var(--lime-green);
+    padding: 12px 28px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    width: fit-content;
+    transition: all 0.3s ease;
+}
+
+.btn-lime:hover {
+    background-color: var(--lime-green);
+    color: #000000;
+    box-shadow: 0 0 20px rgba(210, 252, 101, 0.35);
+}
+
+
+/* ==================== GENERAL BENTO CARD RULES ==================== */
+.bento-card {
+    position: relative;
+    width: 100%;
+    border-radius: 28px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    z-index: 5;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.card-gradient-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(5, 5, 5, 0.95) 0%, rgba(5, 5, 5, 0.4) 50%, rgba(5, 5, 5, 0.1) 100%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Card Content Positions */
+.card-content-wrapper {
+    position: relative;
+    z-index: 10;
+    padding: 64px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card-content-wrapper.bottom-left {
+    align-items: flex-start;
+    text-align: left;
+}
+
+.card-content-wrapper.bottom-right {
+    align-items: flex-start;
+    margin-left: auto;
+    text-align: left;
+}
+
+/* Bento Card Text Typography */
+.card-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+}
+
+.card-title {
+    font-family: 'Arial Black', 'Helvetica Neue', sans-serif;
+    font-size: clamp(2rem, 4vw, 4rem);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    line-height: 0.95;
+}
+
+.card-description {
+    font-size: clamp(1rem, 1.2vw, 1.25rem);
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 480px;
+    line-height: 1.5;
+}
+
+/* Elegant Buttons inside Bento cards */
+.pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 16px 36px;
+    border-radius: 9999px;
+    margin-top: 12px;
+}
+
+/* Specific Bento Button Palette */
+.coral-btn {
+    background-color: var(--coral-pink);
+    color: #0c0512;
+}
+
+.outline-btn {
+    background-color: #ffc4af;
+    color: #0c0512;
+}
+
+.lime-btn {
+    background-color: var(--neon-lime);
+    color: #0c0512;
+}
+
+.play-icon {
+    font-size: 10px;
+    margin-right: 4px;
+}
+
+.arrow-icon {
+    font-size: 14px;
+}
+
+
+/* ==================== SECTION 4: TRAILER SECTION ==================== */
+.trailer-section {
+    position: relative;
+    width: 100%;
+    padding: 100px 64px 40px 64px;
+    background-color: #050505;
+}
+
+.trailer-card {
+    height: 80vh;
+    min-height: 580px;
+    background-image: url('https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_02_ultrawide.09dke7w7_v~z_.jpg');
+}
+
+
+/* ==================== SECTION 5: BENTO GRID SECTION ==================== */
+.bento-section {
+    position: relative;
+    width: 100%;
+    padding: 40px 64px 80px 64px;
+    background-color: #050505;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.leonida-card {
+    height: 80vh;
+    min-height: 580px;
+    background-image: url('https://www.rockstargames.com/VI/_next/static/media/Cal_Hampton_03.0.q68~pt1to9z.jpg');
+}
+
+.leonida-card .card-content-wrapper {
+    max-width: 600px;
+}
+
+.media-card {
+    height: 80vh;
+    min-height: 580px;
+    background-image: url('https://www.rockstargames.com/VI/_next/static/media/DreQuan_Priest_landscape.0_b7hszyze6cy.jpg');
+}
+
+
+/* ==================== SECTION 6: ROCKSTAR FOOTER ==================== */
+.rockstar-footer {
+    position: relative;
+    background-color: #0c0715;
+    padding: 100px 64px 60px 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    z-index: 10;
+}
+
+/* Epic Custom GTA VI Footer Logo */
+.gta-vi-footer-logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.gta-logo-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-vi-bg {
+    font-family: 'Arial Black', 'Helvetica Neue', sans-serif;
+    font-size: 150px;
+    font-weight: 900;
+    letter-spacing: -0.05em;
+    line-height: 0.8;
+    background: linear-gradient(135deg, #a855f7 0%, #ec4899 45%, #f97316 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 4px 15px rgba(0, 0, 0, 0.7));
+}
+
+.footer-gta-text {
+    position: absolute;
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-size: 26px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #ffffff;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    top: 50%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+}
+
+/* Newsletter Subscription Pill */
+.propaganda-banner-container {
+    width: 100%;
+    max-width: 1080px;
+}
+
+.propaganda-inner-pill {
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 48px;
+    background-color: rgba(5, 5, 5, 0.3);
+    gap: 40px;
+}
+
+.propaganda-left-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    white-space: nowrap;
+}
+
+.rockstar-star-logo {
+    height: 32px;
+    width: 32px;
+    color: #ffffff;
+}
+
+.propaganda-brand-text {
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.propaganda-right-msg {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.5;
+    text-align: right;
+    max-width: 580px;
+}
+
+/* Social Media Row */
+.social-links-row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.social-icon {
+    color: #ffffff;
+    opacity: 0.7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    transition: opacity 0.2s;
+}
+
+.social-icon:hover {
+    opacity: 1;
+}
+
+.social-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Policy Legal links */
+.footer-links-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    max-width: 900px;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #ffffff;
+    opacity: 0.5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    transition: opacity 0.2s;
+}
+
+.footer-link:hover {
+    opacity: 0.8;
+}
+
+/* ESRB Rating Section */
+.esrb-rating-block {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 40px;
+    width: 100%;
+    max-width: 680px;
+    justify-content: center;
+}
+
+.esrb-badge {
+    border: 3px solid #ffffff;
+    padding: 4px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #000000;
+    width: 54px;
+    height: 64px;
+}
+
+.esrb-letter {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.esrb-text {
+    font-size: 6px;
+    font-weight: 900;
+    color: #ffffff;
+    text-align: center;
+    margin-top: 2px;
+    letter-spacing: -0.01em;
+}
+
+.esrb-description-box {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.esrb-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.esrb-subtitle {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.esrb-link {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* ==========================================================================
+   Responsive Adaptations
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .header {
+        padding: 30px 40px;
+    }
+
+    .editorial-nav {
+        display: none;
+        /* Hide middle nav on smaller screens */
+    }
+
+    .hero-cover-art-section {
+        padding: 120px 40px 60px 40px;
+    }
+
+    .controls-row {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+    }
+
+    .coming-info {
+        align-items: center;
+    }
+
+    .console-logos {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .location-section {
+        padding: 100px 24px 60px 24px;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .location-content-container {
+        max-width: 100%;
+        gap: 16px;
+    }
+
+    .location-title {
+        font-size: clamp(2.2rem, 8vw, 3.8rem);
+    }
+
+    .location-description {
+        font-size: clamp(1.1rem, 4vw, 1.5rem);
+        line-height: 1.4;
+    }
+
+    .protagonists-section {
+        padding: 0 40px 60px 40px;
+    }
+
+    .ultimate-card {
+        padding: 40px;
+    }
+
+    .ultimate-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .ultimate-left-spacer {
+        display: none;
+    }
+
+    .ultimate-actions {
+        justify-content: center;
+    }
+
+    .cover-art-container {
+        width: 280px;
+    }
+
+    .bonus-card {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .bonus-card-overlay {
+        background: linear-gradient(to top, rgba(5, 5, 5, 0.98) 0%, rgba(5, 5, 5, 0.8) 55%, rgba(5, 5, 5, 0.3) 100%);
+    }
+
+    .bonus-content {
+        grid-column: 1;
+        padding: 240px 32px 40px 32px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .bonus-desc {
+        max-width: 100%;
+    }
+
+    .btn-lime {
+        margin: 0 auto;
+    }
+
+    .trailer-section,
+    .bento-section,
+    .rockstar-footer {
+        padding: 60px 40px;
+    }
+
+    .propaganda-inner-pill {
+        flex-direction: column;
+        border-radius: 24px;
+        padding: 32px;
+        align-items: flex-start;
+        gap: 16px;
+        text-align: left;
+    }
+
+    .propaganda-right-msg {
+        text-align: left;
+    }
+
+    .leonida-card .card-content-wrapper.bottom-right {
+        margin-left: 0;
+    }
+}
+
+/* ==================== FULLSCREEN OVERLAY MENU STYLING ==================== */
+.fullscreen-menu-overlay {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 99999;
+    /* Higher than sticky navigation */
+    font-family: var(--font-primary);
+    overflow: hidden;
+}
+
+/* Show when body is active */
+body.menu-active {
+    overflow: hidden !important;
+}
+
+body.menu-active .fullscreen-menu-overlay {
+    display: flex;
+    /* Instant display */
+}
+
+/* LEFT PANEL (60%) */
+.menu-left-panel {
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(135deg, #18112c 0%, #29122c 50%, #0e0716 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+.menu-noise-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 2;
+}
+
+.menu-vignette-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, transparent 30%, rgba(0, 0, 0, 0.6) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.menu-logo-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 3;
+}
+
+.menu-gta-vi-logo {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+}
+
+/* Footer of Left Panel */
+.menu-left-footer {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.menu-coming-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.menu-coming-label {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--text-muted);
+}
+
+.menu-coming-date {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: var(--text-white);
+}
+
+.menu-preorder-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-preorder-action-btn {
+    display: inline-block;
+    background-color: #fbc6d0;
+    /* Beautiful soft pink/pastel pink background from the image */
+    color: #0d0d14;
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    padding: 14px 36px;
+    border-radius: 50px;
+    /* Pill-shaped */
+    text-decoration: none;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(251, 198, 208, 0.25);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.menu-preorder-action-btn:hover {
+    transform: scale(1.05);
+    background-color: #ffced7;
+}
+
+.menu-platform-logos {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu-console-logo {
+    max-height: 20px;
+    width: auto;
+    opacity: 0.75;
+}
+
+.menu-console-logo.ps5 {
+    mix-blend-mode: screen;
+}
+
+.menu-console-logo.xbox {
+    filter: brightness(0) invert(1);
+}
+
+/* RIGHT PANEL (40%) */
+.menu-right-panel {
+    width: 40%;
+    height: 100%;
+    background-color: #08080c;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px;
+    border-left: 1px solid var(--border-light);
+    position: relative;
+}
+
+.menu-right-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.menu-brand-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu-rockstar-logo {
+    width: 24px;
+    height: 24px;
+    color: #ffffff;
+}
+
+.menu-brand-divider {
+    font-size: 14px;
+    color: var(--border-light);
+}
+
+.menu-game-title {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--text-white);
+}
+
+.menu-close-btn {
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.menu-close-btn:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.menu-close-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* Navigation Links */
+.menu-nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin: auto 0;
+}
+
+.menu-nav-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: #ffffff;
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    padding: 8px 0;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.menu-nav-item span {
+    display: inline-block;
+}
+
+.menu-nav-item:hover {
+    color: var(--coral-pink);
+    padding-left: 8px;
+}
+
+/* HOME should look prominent, active style from the image */
+.menu-nav-item.active {
+    color: #e2fc52;
+    /* Vivid lime-yellow highlighting the current active page */
+}
+
+.menu-nav-item.active:hover {
+    color: #eeff80;
+}
+
+.menu-chevron-icon {
+    width: 20px;
+    height: 20px;
+    opacity: 0.5;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.menu-nav-item:hover .menu-chevron-icon {
+    opacity: 1;
+    transform: translateX(4px);
+}
+
+/* Footer selectors */
+.menu-right-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-top: 1px solid var(--border-light);
+    padding-top: 30px;
+}
+
+.menu-selector-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-gray);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.menu-selector-item:hover {
+    color: var(--text-white);
+}
+
+.menu-footer-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.menu-chevron-up-icon {
+    width: 12px;
+    height: 12px;
+    opacity: 0.7;
+}
+
+/* Responsive Rules for overlay menu */
+@media (max-width: 991px) {
+    .fullscreen-menu-overlay {
+        flex-direction: column;
+    }
+
+    .menu-left-panel {
+        width: 100%;
+        height: 45%;
+        padding: 30px;
+    }
+
+    .menu-right-panel {
+        width: 100%;
+        height: 55%;
+        padding: 30px;
+        border-left: none;
+        border-top: 1px solid var(--border-light);
+    }
+
+    .menu-gta-vi-logo {
+        max-width: 200px;
+    }
+
+    .menu-nav-links {
+        gap: 14px;
+    }
+
+    .menu-nav-item {
+        font-size: 20px;
+    }
+
+    .menu-preorder-action-btn {
+        padding: 10px 24px;
+        font-size: 11px;
+    }
+
+    .menu-coming-date {
+        font-size: 14px;
+    }
+}
+
+/* ==================== RESPONSIVE ULTIMATE CARD RULES ==================== */
+@media (max-width: 991px) {
+    .ultimate-card {
+        padding: 40px 24px;
+    }
+
+    .ultimate-card-content {
+        flex-direction: column;
+        gap: 32px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .ultimate-left-col {
+        width: 100%;
+    }
+
+    .cover-art-container-new {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .ultimate-right-col {
+        align-items: center;
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .ultimate-huge-title {
+        font-size: 2.8rem;
+        text-align: center;
+    }
+
+    .ultimate-desc {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .btn-sandy-pill {
+        padding: 12px 32px;
+        font-size: 13px;
+    }
+}
